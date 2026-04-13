@@ -1,0 +1,14 @@
+E:\PROGRAMACION\STOCK\ProfitTrackerApp\bin\Debug\net8.0\ProfitTrackerApp.exe
+E:\PROGRAMACION\STOCK\ProfitTrackerApp\bin\Debug\net8.0\ProfitTrackerApp.deps.json
+E:\PROGRAMACION\STOCK\ProfitTrackerApp\bin\Debug\net8.0\ProfitTrackerApp.runtimeconfig.json
+E:\PROGRAMACION\STOCK\ProfitTrackerApp\bin\Debug\net8.0\ProfitTrackerApp.dll
+E:\PROGRAMACION\STOCK\ProfitTrackerApp\bin\Debug\net8.0\ProfitTrackerApp.pdb
+E:\PROGRAMACION\STOCK\ProfitTrackerApp\obj\Debug\net8.0\ProfitTrackerApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\PROGRAMACION\STOCK\ProfitTrackerApp\obj\Debug\net8.0\ProfitTrackerApp.AssemblyInfoInputs.cache
+E:\PROGRAMACION\STOCK\ProfitTrackerApp\obj\Debug\net8.0\ProfitTrackerApp.AssemblyInfo.cs
+E:\PROGRAMACION\STOCK\ProfitTrackerApp\obj\Debug\net8.0\ProfitTrackerApp.csproj.CoreCompileInputs.cache
+E:\PROGRAMACION\STOCK\ProfitTrackerApp\obj\Debug\net8.0\ProfitTrackerApp.dll
+E:\PROGRAMACION\STOCK\ProfitTrackerApp\obj\Debug\net8.0\refint\ProfitTrackerApp.dll
+E:\PROGRAMACION\STOCK\ProfitTrackerApp\obj\Debug\net8.0\ProfitTrackerApp.pdb
+E:\PROGRAMACION\STOCK\ProfitTrackerApp\obj\Debug\net8.0\ProfitTrackerApp.genruntimeconfig.cache
+E:\PROGRAMACION\STOCK\ProfitTrackerApp\obj\Debug\net8.0\ref\ProfitTrackerApp.dll
