@@ -26,14 +26,6 @@ Este proyecto nace de la necesidad de automatizar el control de stock y el cálc
 
 ---
 
-## 📸 Demo de funcionamiento
-
-Aquí puedes ver cómo luce el reporte final generado por la aplicación:
-
-> ****
-> *(Sugerencia: Aquí sube tu captura de pantalla de la terminal negra con los resultados)*
-
----
 
 ## 🚀 Cómo ejecutarlo en tu PC
 
